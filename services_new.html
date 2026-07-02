@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Design Seahub Services - Online Shopping, Fast Delivery, Secure Payments, and Premium Customer Support">
+    <meta name="keywords" content="services, shopping, delivery, payment, support">
+    <title>Our Services - Design Seahub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation & Header -->
+    <header class="header">
+        <div class="container-fluid">
+            <div class="top-bar">
+                <div class="top-bar-left">
+                    <a href="tel:+1234567890" class="contact-link">📞 +1 (234) 567-8900</a>
+                    <span class="separator">|</span>
+                    <a href="mailto:support@designseahub.com" class="contact-link">✉️ support@designseahub.com</a>
+                </div>
+                <div class="top-bar-right">
+                    <a href="#" class="promo-link">🎁 Free Shipping on Orders Over $50</a>
+                </div>
+            </div>
+
+            <nav class="navbar">
+                <div class="navbar-container">
+                    <div class="logo">
+                        <a href="index.html" class="logo-link">
+                            <span class="logo-icon">🌊</span>
+                            <span class="logo-text">Design Seahub</span>
+                        </a>
+                    </div>
+
+                    <div class="search-container">
+                        <form class="search-form" id="searchForm">
+                            <input type="text" class="search-input" placeholder="Search products..." id="searchInput">
+                            <button type="submit" class="search-btn">🔍</button>
+                        </form>
+                    </div>
+
+                    <ul class="nav-menu">
+                        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                        <li class="nav-item"><a href="services.html" class="nav-link active">Services</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+
+                    <div class="header-icons">
+                        <div class="icon-group wishlist-icon" id="wishlistIcon">
+                            <span>❤️</span>
+                            <span class="badge" id="wishlistCount">0</span>
+                        </div>
+                        <div class="icon-group cart-icon" id="cartIcon">
+                            <span>🛒</span>
+                            <span class="badge" id="cartCount">0</span>
+                        </div>
+                        <div class="icon-group account-icon"><span>👤</span></div>
+                    </div>
+
+                    <div class="hamburger" id="hamburger">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" style="height: 350px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 0; margin: 0;">
+            <div style="display: flex; align-items: center; justify-content: center; height: 100%; color: white; text-align: center;">
+                <div style="max-width: 800px; z-index: 10;">
+                    <h1 style="font-size: 48px; font-weight: 700; margin-bottom: 15px;">Our Services</h1>
+                    <p style="font-size: 18px; opacity: 0.95;">Comprehensive solutions for all your shopping needs</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Overview -->
+        <section style="padding: 60px 0; background: white;">
+            <div class="container">
+                <h2 class="section-title" style="text-align: center;">What We Offer</h2>
+                <p style="text-align: center; font-size: 16px; color: #666; max-width: 600px; margin: 0 auto 40px;">
+                    At Design Seahub, we provide a complete eCommerce ecosystem designed to make your shopping experience seamless, secure, and enjoyable.
+                </p>
+
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🌐</div>
+                        <h3>Online Shopping Platform</h3>
+                        <p>Browse thousands of products across multiple categories with an intuitive, user-friendly interface designed for easy navigation.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🚀</div>
+                        <h3>Fast Delivery</h3>
+                        <p>Express shipping options available for all orders. Tracked deliveries ensure you know exactly when your package arrives.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔐</div>
+                        <h3>Secure Payment System</h3>
+                        <p>Industry-leading encryption and multiple payment options including credit cards, digital wallets, and bank transfers.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💬</div>
+                        <h3>Customer Support</h3>
+                        <p>24/7 customer service through multiple channels including chat, email, and phone to assist you anytime.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🤝</div>
+                        <h3>Vendor Partnership</h3>
+                        <p>Opportunities for businesses to partner with us and reach thousands of customers. Competitive commission rates.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⭐</div>
+                        <h3>Quality Guarantee</h3>
+                        <p>All products are verified for authenticity. 30-day money-back guarantee on all purchases.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Detailed Service Sections -->
+        <section style="padding: 60px 0; background: linear-gradient(135deg, #f5f7fa 0%, white 100%);">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; margin-bottom: 60px;">
+                    <div>
+                        <h2 style="font-size: 32px; font-weight: 700; margin-bottom: 20px;">Premium Online Shopping</h2>
+                        <p style="color: #666; line-height: 1.8; margin-bottom: 15px;">
+                            Our platform offers an extensive catalog of carefully curated products from trusted brands and vendors. With advanced search filters, personalized recommendations, and daily deals, finding exactly what you need is easier than ever.
+                        </p>
+                        <ul style="list-style: none; gap: 12px; display: flex; flex-direction: column;">
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>Advanced product search and filtering</span></li>
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>Personalized product recommendations</span></li>
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>Daily deals and exclusive offers</span></li>
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>Customer reviews and ratings</span></li>
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>Wishlist and saved items</span></li>
+                        </ul>
+                    </div>
+                    <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 12px; height: 350px; display: flex; align-items: center; justify-content: center; color: white; font-size: 100px;">
+                        🛍️
+                    </div>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; margin-bottom: 60px;">
+                    <div style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); border-radius: 12px; height: 350px; display: flex; align-items: center; justify-content: center; color: white; font-size: 100px;">
+                        🚚
+                    </div>
+                    <div>
+                        <h2 style="font-size: 32px; font-weight: 700; margin-bottom: 20px;">Fast & Reliable Delivery</h2>
+                        <p style="color: #666; line-height: 1.8; margin-bottom: 15px;">
+                            We've partnered with leading logistics companies to ensure your orders arrive quickly and safely. Real-time tracking keeps you informed every step of the way.
+                        </p>
+                        <ul style="list-style: none; gap: 12px; display: flex; flex-direction: column;">
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>Express delivery options (1-2 days)</span></li>
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>Real-time order tracking</span></li>
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>Free shipping on orders over $50</span></li>
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>Nationwide coverage</span></li>
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>Damage protection guarantee</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; margin-bottom: 60px;">
+                    <div>
+                        <h2 style="font-size: 32px; font-weight: 700; margin-bottom: 20px;">Secure Payment System</h2>
+                        <p style="color: #666; line-height: 1.8; margin-bottom: 15px;">
+                            Your security is our priority. We use bank-level encryption and support multiple payment methods to give you peace of mind with every transaction.
+                        </p>
+                        <ul style="list-style: none; gap: 12px; display: flex; flex-direction: column;">
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>256-bit SSL encryption</span></li>
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>Multiple payment options (Visa, Mastercard, PayPal, Apple Pay)</span></li>
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>Fraud protection</span></li>
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>PCI-DSS compliant</span></li>
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>Installment payment options</span></li>
+                        </ul>
+                    </div>
+                    <div style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); border-radius: 12px; height: 350px; display: flex; align-items: center; justify-content: center; color: white; font-size: 100px;">
+                        🔐
+                    </div>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center;">
+                    <div style="background: linear-gradient(135deg, #10b981 0%, #059669 100%); border-radius: 12px; height: 350px; display: flex; align-items: center; justify-content: center; color: white; font-size: 100px;">
+                        💚
+                    </div>
+                    <div>
+                        <h2 style="font-size: 32px; font-weight: 700; margin-bottom: 20px;">Customer Support</h2>
+                        <p style="color: #666; line-height: 1.8; margin-bottom: 15px;">
+                            Our dedicated support team is always ready to help. Whether you have questions or need assistance, we're here for you 24/7.
+                        </p>
+                        <ul style="list-style: none; gap: 12px; display: flex; flex-direction: column;">
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>24/7 live chat support</span></li>
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>Email support with fast response times</span></li>
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>Phone support during business hours</span></li>
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>Comprehensive FAQ and help center</span></li>
+                            <li style="display: flex; align-items: center; gap: 10px;">✅ <span>Easy returns and refunds</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Vendor Partnership Section -->
+        <section style="padding: 60px 0; background: white;">
+            <div class="container">
+                <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 50px; border-radius: 12px; text-align: center;">
+                    <h2 style="font-size: 36px; font-weight: 700; margin-bottom: 20px;">Become a Vendor Partner</h2>
+                    <p style="font-size: 16px; margin-bottom: 30px; opacity: 0.95;">
+                        Join thousands of businesses selling on Design Seahub and reach thousands of customers. We provide the tools and support you need to succeed.
+                    </p>
+                    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; margin-bottom: 40px;">
+                        <div>
+                            <div style="font-size: 36px; margin-bottom: 10px;">📊</div>
+                            <h3 style="margin-bottom: 10px;">Growth Opportunities</h3>
+                            <p>Scale your business with access to our large customer base</p>
+                        </div>
+                        <div>
+                            <div style="font-size: 36px; margin-bottom: 10px;">💰</div>
+                            <h3 style="margin-bottom: 10px;">Competitive Commission</h3>
+                            <p>Attractive commission rates with flexible payment terms</p>
+                        </div>
+                        <div>
+                            <div style="font-size: 36px; margin-bottom: 10px;">🛠️</div>
+                            <h3 style="margin-bottom: 10px;">Full Support</h3>
+                            <p>Dedicated vendor support team and marketing assistance</p>
+                        </div>
+                    </div>
+                    <button class="cta-button primary" style="background: white; color: var(--primary-color); border: none;">Apply as Vendor</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section style="padding: 60px 0; background: linear-gradient(135deg, #f5f7fa 0%, white 100%); text-align: center;">
+            <div class="container">
+                <h2 style="font-size: 36px; font-weight: 700; margin-bottom: 20px;">Ready to Start Shopping?</h2>
+                <p style="font-size: 16px; color: #666; margin-bottom: 30px; max-width: 600px; margin-left: auto; margin-right: auto;">
+                    Join millions of customers enjoying the Design Seahub experience. Shop now and discover amazing products at great prices.
+                </p>
+                <a href="index.html" class="cta-button primary">Start Shopping</a>
+                <a href="contact.html" class="cta-button secondary" style="margin-left: 15px;">Contact Us</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Shopping Cart</h2>
+            <button class="close-btn" id="closeCart">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-message">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-price" id="totalPrice">$0.00</span>
+            </div>
+            <button class="cta-button primary checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <div class="overlay" id="cartOverlay"></div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>About Design Seahub</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Policies</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">👍 Facebook</a>
+                        <a href="#">🐦 Twitter</a>
+                        <a href="#">📷 Instagram</a>
+                        <a href="#">▶️ YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Design Seahub. All rights reserved.</p>
+                <div class="payment-methods">
+                    <span>Accepted payments:</span>
+                    <span>💳 Visa</span>
+                    <span>💳 Mastercard</span>
+                    <span>💳 PayPal</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

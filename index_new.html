@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Design Seahub - Premium Online Shopping for Quality Products and Services">
+    <meta name="keywords" content="ecommerce, shopping, products, online store, premium quality">
+    <meta name="author" content="Design Seahub">
+    <title>Design Seahub - Premium Shopping Experience</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation & Header -->
+    <header class="header">
+        <div class="container-fluid">
+            <!-- Top Bar -->
+            <div class="top-bar">
+                <div class="top-bar-left">
+                    <a href="tel:+1234567890" class="contact-link">📞 +1 (234) 567-8900</a>
+                    <span class="separator">|</span>
+                    <a href="mailto:support@designseahub.com" class="contact-link">✉️ support@designseahub.com</a>
+                </div>
+                <div class="top-bar-right">
+                    <a href="#" class="promo-link">🎁 Free Shipping on Orders Over $50</a>
+                </div>
+            </div>
+
+            <!-- Main Navigation -->
+            <nav class="navbar">
+                <div class="navbar-container">
+                    <div class="logo">
+                        <a href="index.html" class="logo-link">
+                            <span class="logo-icon">🌊</span>
+                            <span class="logo-text">Design Seahub</span>
+                        </a>
+                    </div>
+
+                    <!-- Search Bar -->
+                    <div class="search-container">
+                        <form class="search-form" id="searchForm">
+                            <input type="text" class="search-input" placeholder="Search products..." id="searchInput">
+                            <button type="submit" class="search-btn">🔍</button>
+                        </form>
+                    </div>
+
+                    <!-- Navigation Menu -->
+                    <ul class="nav-menu">
+                        <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                        <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">About Us</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
+                    </ul>
+
+                    <!-- Icons -->
+                    <div class="header-icons">
+                        <div class="icon-group wishlist-icon" id="wishlistIcon">
+                            <span>❤️</span>
+                            <span class="badge" id="wishlistCount">0</span>
+                        </div>
+                        <div class="icon-group cart-icon" id="cartIcon">
+                            <span>🛒</span>
+                            <span class="badge" id="cartCount">0</span>
+                        </div>
+                        <div class="icon-group account-icon">
+                            <span>👤</span>
+                        </div>
+                    </div>
+
+                    <div class="hamburger" id="hamburger">
+                        <span></span><span></span><span></span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-carousel">
+                <div class="carousel-item active" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <div class="carousel-content">
+                        <h1 class="hero-title">Summer Collection 2024</h1>
+                        <p class="hero-subtitle">Discover the latest trends and exclusive deals</p>
+                        <a href="#featured" class="cta-button primary">Shop Now</a>
+                    </div>
+                </div>
+                <div class="carousel-item" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <div class="carousel-content">
+                        <h1 class="hero-title">Mega Sale - Up to 70% Off</h1>
+                        <p class="hero-subtitle">Limited time offer on selected items</p>
+                        <a href="#deals" class="cta-button primary">View Deals</a>
+                    </div>
+                </div>
+                <div class="carousel-item" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <div class="carousel-content">
+                        <h1 class="hero-title">New Arrivals</h1>
+                        <p class="hero-subtitle">Fresh products every day</p>
+                        <a href="#trending" class="cta-button primary">Explore</a>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control prev" id="prevSlide">❮</button>
+            <button class="carousel-control next" id="nextSlide">❯</button>
+            <div class="carousel-indicators">
+                <button class="indicator active" data-slide="0"></button>
+                <button class="indicator" data-slide="1"></button>
+                <button class="indicator" data-slide="2"></button>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories-section">
+            <div class="container">
+                <h2 class="section-title">Shop by Category</h2>
+                <div class="categories-grid">
+                    <div class="category-card"><div class="category-icon">👗</div><h3>Fashion</h3><p>Clothing & Accessories</p></div>
+                    <div class="category-card"><div class="category-icon">🏠</div><h3>Home & Garden</h3><p>Furniture & Decor</p></div>
+                    <div class="category-card"><div class="category-icon">📱</div><h3>Electronics</h3><p>Gadgets & Tech</p></div>
+                    <div class="category-card"><div class="category-icon">🏃</div><h3>Sports</h3><p>Equipment & Gear</p></div>
+                    <div class="category-card"><div class="category-icon">📚</div><h3>Books</h3><p>Education & Literature</p></div>
+                    <div class="category-card"><div class="category-icon">🍽️</div><h3>Kitchen</h3><p>Dining & Cookware</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section class="featured-section" id="featured">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Products</h2>
+                    <a href="#" class="view-all-link">View All →</a>
+                </div>
+                <div class="products-grid" id="featuredProducts"></div>
+            </div>
+        </section>
+
+        <!-- Best Deals -->
+        <section class="deals-section" id="deals">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Best Deals Today</h2>
+                    <span class="deals-timer">⏰ Ends in 24 Hours</span>
+                </div>
+                <div class="products-grid" id="dealsProducts"></div>
+            </div>
+        </section>
+
+        <!-- Promotional Banner -->
+        <section class="promo-banner">
+            <div class="container">
+                <div class="banner-content">
+                    <h3>Exclusive Member Benefits</h3>
+                    <p>Join our loyalty program and get instant rewards on every purchase</p>
+                    <button class="cta-button secondary">Join Now</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trending Products -->
+        <section class="trending-section" id="trending">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Trending Now</h2>
+                    <a href="#" class="view-all-link">View All →</a>
+                </div>
+                <div class="products-grid" id="trendingProducts"></div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us -->
+        <section class="why-choose-us">
+            <div class="container">
+                <h2 class="section-title">Why Choose Design Seahub?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🚚</div>
+                        <h3>Fast Delivery</h3>
+                        <p>Quick and reliable shipping to your doorstep</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔒</div>
+                        <h3>Secure Payment</h3>
+                        <p>100% secure transactions with multiple payment options</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">↩️</div>
+                        <h3>Easy Returns</h3>
+                        <p>Hassle-free returns within 30 days</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⭐</div>
+                        <h3>Premium Quality</h3>
+                        <p>Authentic products from trusted brands</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="testimonials-section">
+            <div class="container">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"Design Seahub has the best selection! Quality is amazing and delivery is super fast!"</p>
+                        <p class="testimonial-author">— Sarah Johnson</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"Outstanding customer service! They helped with my order and made everything smooth."</p>
+                        <p class="testimonial-author">— Michael Chen</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p class="testimonial-text">"Prices are competitive and the website is easy to navigate. Highly recommended!"</p>
+                        <p class="testimonial-author">— Emily Rodriguez</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter-section">
+            <div class="container">
+                <div class="newsletter-content">
+                    <h2>Subscribe to Our Newsletter</h2>
+                    <p>Get exclusive deals, new arrivals, and special offers delivered to your inbox</p>
+                    <form class="newsletter-form" id="newsletterForm">
+                        <div class="form-group">
+                            <input type="email" placeholder="Enter your email address" required>
+                            <button type="submit" class="cta-button primary">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h2>Shopping Cart</h2>
+            <button class="close-btn" id="closeCart">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p class="empty-message">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span class="total-price" id="totalPrice">$0.00</span>
+            </div>
+            <button class="cta-button primary checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <div class="overlay" id="cartOverlay"></div>
+
+    <!-- Product Modal -->
+    <div class="modal" id="productModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">✕</button>
+            <div class="modal-body" id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h4>About Design Seahub</h4>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Policies</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Security</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">👍 Facebook</a>
+                        <a href="#">🐦 Twitter</a>
+                        <a href="#">📷 Instagram</a>
+                        <a href="#">▶️ YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Design Seahub. All rights reserved.</p>
+                <div class="payment-methods">
+                    <span>Accepted payments:</span>
+                    <span>💳 Visa</span>
+                    <span>💳 Mastercard</span>
+                    <span>💳 PayPal</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

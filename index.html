@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Design Seahub - Premium Online Shopping for Quality Products">
+    <meta name="keywords" content="ecommerce, shopping, products, online store">
+    <meta name="author" content="Design Seahub">
+    <title>Design Seahub - Premium Shopping Experience</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation & Header -->
+    <header class="header">
+        <div class="container-fluid">
+            <!-- Top Bar -->
+            <div class="top-bar">
+                <div class="top-bar-left">
+                    <a href="tel:+1234567890" class="contact-link">📞 +1 (234) 567-8900</a>
+                    <span class="separator">|</span>
+                    <a href="mailto:support@designseahub.com" class="contact-link">✉️ support@designseahub.com</a>
+                </div>
+                <div class="top-bar-right">
+                    <a href="#" class="promo-link">🎁 Free Shipping on Orders Over $50</a>
+                </div>
+            </div>
+
+            <!-- Main Navigation -->
+            <nav class="navbar">
+                <div class="navbar-container">
+                    <!-- Logo -->
+                    <div class="logo">
+                        <a href="index.html" class="logo-link">
+                            <span class="logo-icon">🌊</span>
+                            <span class="logo-text">Design Seahub</span>
+                        </a>
+                    </div>
+
+                    <!-- Search Bar -->
+                    <div class="search-container">
+                        <form class="search-form" id="searchForm">
+                            <input type="text" class="search-input" placeholder="Search for products..." id="searchInput">
+                            <button type="submit" class="search-btn">🔍</button>
+                        </form>
+                    </div>
+
+                    <!-- Navigation Menu -->
+                    <ul class="nav-menu">
+                        <li class="nav-item">
+                            <a href="index.html" class="nav-link active">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="services.html" class="nav-link">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="about.html" class="nav-link">About Us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="contact.html" class="nav-link">Contact</a>
+                        </li>
+                    </ul>
+
+                    <!-- Icons -->
+                    <div class="header-icons">
+                        <div class="icon-group wishlist-icon" id="wishlistIcon">
+                            <span>❤️</span>
+                            <span class="badge" id="wishlistCount">0</span>
+                        </div>
+                        <div class="icon-group cart-icon" id="cartIcon">
+                            <span>🛒</span>
+                            <span class="badge" id="cartCount">0</span>
+                        </div>
+                        <div class="icon-group account-icon">
+                            <span>👤</span>
+                        </div>
+                    </div>
+
+                    <!-- Mobile Menu Toggle -->
+                    <div class="hamburger" id="hamburger">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section with Carousel -->
+        <section class="hero">
+            <div class="hero-carousel">
+                <div class="carousel-item active" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <div class="carousel-content">
+                        <h1 class="hero-title">Summer Collection 2024</h1>
+                        <p class="hero-subtitle">Discover the latest trends and exclusive deals</p>
+                        <a href="#featured" class="cta-button primary">Shop Now</a>
+                    </div>
+                </div>
+                <div class="carousel-item" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <div class="carousel-content">
+                        <h1 class="hero-title">Mega Sale - Up to 70% Off</h1>
+                        <p class="hero-subtitle">Limited time offer on selected items</p>
+                        <a href="#deals" class="cta-button primary">View Deals</a>
+                    </div>
+                </div>
+                <div class="carousel-item" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <div class="carousel-content">
+                        <h1 class="hero-title">New Arrivals</h1>
+                        <p class="hero-subtitle">Fresh products every day</p>
+                        <a href="#trending" class="cta-button primary">Explore</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="carousel-control prev" id="prevSlide">❮</button>
+            <button class="carousel-control next" id="nextSlide">❯</button>
+
+            <!-- Carousel Indicators -->
+            <div class="carousel-indicators">
+                <button class="indicator active" data-slide="0"></button>
+                <button class="indicator" data-slide="1"></button>
+                <button class="indicator" data-slide="2"></button>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section class="categories-section">
+            <div class="container">
+                <h2 class="section-title">Shop by Category</h2>
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <div class="category-icon">👗</div>
+                        <h3>Fashion</h3>
+                        <p>Clothing & Accessories</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🏠</div>
+                        <h3>Home & Garden</h3>
+                        <p>Furniture & Decor</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">📱</div>
+                        <h3>Electronics</h3>
+                        <p>Gadgets & Tech</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🏃</div>
+                        <h3>Sports</h3>
+                        <p>Equipment & Gear</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">📚</div>
+                        <h3>Books</h3>
+                        <p>Education & Literature</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-icon">🍽️</div>
+                        <h3>Kitchen</h3>
+                        <p>Dining & Cookware</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products Section -->
+        <section class="featured-section" id="featured">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Products</h2>
+                    <a href="#" class="view-all-link">View All →</a>
+                </div>
+                <div class="products-grid" id="featuredProducts">
+                        <h3>Contemporary Kitchen</h3>
+                        <p>Minimalist design meets functionality</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.pexels.com/photos/1522184/pexels-photo-1522184.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Bedroom design">
+                    <div class="project-info">
+                        <h3>Master Bedroom Suite</h3>
+                        <p>Luxury comfort and sophisticated style</p>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <img src="https://images.pexels.com/photos/1643389/pexels-photo-1643389.jpeg?auto=compress&cs=tinysrgb&w=1200" alt="Living room">
+                    <div class="project-info">
+                        <h3>Elegant Living Space</h3>
+                        <p>Classic design with modern touches</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-choose-us">
+        <div class="container">
+            <h2>Why Choose Us</h2>
+            <div class="features-grid">
+                <div class="feature">
+                    <div class="feature-icon">✨</div>
+                    <h3>Personalized Design</h3>
+                    <p>We create bespoke spaces tailored to your lifestyle and preferences</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Expert Team</h3>
+                    <p>Experienced designers with a passion for beautiful interiors</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💰</div>
+                    <h3>Budget-Friendly</h3>
+                    <p>Quality design solutions at competitive prices</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">⏱️</div>
+                    <h3>Timely Delivery</h3>
+                    <p>We deliver projects on schedule, every time</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section class="services-preview">
+        <div class="container">
+            <h2>Our Services</h2>
+            <p class="section-subtitle">Comprehensive interior design solutions for every space</p>
+            <div class="services-preview-grid">
+                <div class="service-item">
+                    <h3>Residential Design</h3>
+                    <p>Transform your home into a sanctuary with our residential design services</p>
+                </div>
+                <div class="service-item">
+                    <h3>Commercial Spaces</h3>
+                    <p>Create inspiring work environments that boost productivity and creativity</p>
+                </div>
+                <div class="service-item">
+                    <h3>Consultation</h3>
+                    <p>Get expert advice and design recommendations for your project</p>
+                </div>
+            </div>
+            <a href="services.html" class="view-all-link">View All Services →</a>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Transform Your Space?</h2>
+            <p>Let's work together to create the home of your dreams</p>
+            <a href="contact.html" class="cta-button-light">Get In Touch</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h3>Design for Your Home</h3>
+                <p>Creating beautiful interiors that reflect your unique style</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#">Instagram</a>
+                    <a href="#">Facebook</a>
+                    <a href="#">Pinterest</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Design for Your Home. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
